@@ -3,9 +3,29 @@
 
 ### Kaviyarasi V | Computer Science Engineering | 2027
 
-A curated collection of my technical certifications
-and professional learning experiences, reflecting my
-commitment to continuous learning and software engineering.
+A professional collection of my technical certifications,
+industry experience and continuous learning achievements.
+
+---
+
+## Industry Internship Experience
+
+| Organization | Role | Credential |
+|---|---|---|
+| Go Picnic Technology Solutions | Web-Graphic Designer Intern | [View Certificate](GoPicnic-Internship.jpg) |
+| Autointelli Pvt. Ltd. | Machine Learning Intern | [View Certificate](Autointelli-Internship.jpg) |
+
+### Go Picnic Technology Solutions
+- Web and graphic design
+- Mobile application wireframing
+- UI/UX design
+- AI-assisted creative development
+
+### Autointelli Pvt. Ltd.
+- Supervised Machine Learning
+- Data preprocessing and feature scaling
+- SVM classification
+- Model training and evaluation
 
 ---
 
@@ -13,7 +33,7 @@ commitment to continuous learning and software engineering.
 
 | Certification | Credential |
 |---|---|
-| Foundations of AI and Machine Learning | PDF available in repository |
+| Foundations of AI and Machine Learning | Available in repository |
 | Generative AI | [View Certificate](Generative%20AI.pdf) |
 
 ## Programming & Software Engineering
@@ -52,5 +72,4 @@ commitment to continuous learning and software engineering.
 
 ---
 
-*Continuous learning. Practical implementation.
-Meaningful innovation.*
+*Learn continuously. Build practically. Innovate meaningfully.*
