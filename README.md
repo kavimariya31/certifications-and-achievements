@@ -8,12 +8,13 @@ industry experience and continuous learning achievements.
 
 ---
 
+
 ## Industry Internship Experience
 
 | Organization | Role | Credential |
 |---|---|---|
-| Go Picnic Technology Solutions | Web-Graphic Designer Intern | [View Certificate](GoPicnic-Internship.jpg) |
-| Autointelli Pvt. Ltd. | Machine Learning Intern | [View Certificate](Autointelli-Internship.jpg) |
+| Go Picnic Technology Solutions | Web-Graphic Designer Intern | [View Certificate](GoPicnic-Internship-HD.jpg) |
+| Autointelli Pvt. Ltd. | Machine Learning Intern | [View Certificate](Autointelli-Internship-HD.jpg) |
 
 ### Go Picnic Technology Solutions
 - Web and graphic design
