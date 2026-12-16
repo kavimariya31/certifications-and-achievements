@@ -1,37 +1,56 @@
 
-# Certifications & Achievements
+# Certifications & Professional Achievements
 
-Welcome to my professional credentials portfolio.
+### Kaviyarasi V | Computer Science Engineering | 2027
 
-I am Kaviyarasi V, a final-year Computer Science
-and Engineering student graduating in 2027.
+A curated collection of my technical certifications
+and professional learning experiences, reflecting my
+commitment to continuous learning and software engineering.
 
-This repository documents my continuous learning,
-technical development and professional experiences.
+---
 
-## Technical Certifications
+## Artificial Intelligence & Machine Learning
 
-- MERN Stack Development
-- UX/UI Design
-- Microsoft Azure
-- Agentic AI
+| Certification | Credential |
+|---|---|
+| Foundations of AI and Machine Learning | PDF available in repository |
+| Generative AI | [View Certificate](Generative%20AI.pdf) |
 
-## Internship Experience
+## Programming & Software Engineering
 
-- GoPicnic Technology Solutions
-- Autointelli Pvt. Ltd.
+| Certification | Credential |
+|---|---|
+| Java Programming | [View Certificate](Java%20Programming.pdf) |
+| Object-Oriented Programming | [View Certificate](Object%20Oriented%20Programming.pdf) |
+| Software Engineering | [View Certificate](Software%20Engineering.pdf) |
 
-## Workshops & Professional Training
+## Database Management
 
-Additional technical courses, workshops and
-hands-on learning experiences.
+| Certification | Credential |
+|---|---|
+| SQL Foundations | [View Certificate](SQL%20Foundations.pdf) |
+| SQL Server | [View Certificate](SQL%20Server.pdf) |
 
-## Leadership & Volunteering
+## Cloud Computing
 
-Scouts, leadership activities, volunteering
-and extracurricular achievements.
+| Certification | Credential |
+|---|---|
+| Microsoft Azure Cloud Services | [View Certificate](Microsoft%20Azure%20Cloud%20Services.pdf) |
+
+## UI/UX Design
+
+| Certification | Credential |
+|---|---|
+| UX/UI Design | [View Certificate](UX-UI.pdf) |
+
+---
 
 ## Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/kaviyarasi-391194291)
 - [GitHub](https://github.com/kavimariya31)
+
+---
+
+*Continuous learning. Practical implementation.
+Meaningful innovation.*
